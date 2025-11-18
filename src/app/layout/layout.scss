@@ -1,0 +1,32 @@
+.layout-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.workspace {
+  flex: 1;
+  display: flex;
+  overflow: hidden;   // IMPORTANTE
+}
+
+.orders {
+  width: 360px;
+  background: #16181d;
+  border-right: 1px solid #26292f;
+  overflow-y: auto;
+}
+
+.map {
+  flex: 1;
+  position: relative;
+  overflow: hidden;    // IMPORTANTE
+}

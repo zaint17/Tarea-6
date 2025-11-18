@@ -1,0 +1,92 @@
+.navbar {
+  height: 60px;
+  width: 95%;
+  background: #000;
+  border-bottom: 1px solid #1f2126;
+  display: flex;
+  align-items: center;
+  padding: 0 25px;
+  color: #dcdcdc;
+  font-family: Inter, sans-serif;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 13px;
+  letter-spacing: 0.5px;
+
+  .smart {
+    font-size: 13px;
+    color: #34d7e8;
+    font-weight: 600;
+  }
+  
+  .logistics {
+    font-size: 11px;
+    opacity: 0.6;
+    margin-left: 4px;
+  }
+}
+
+.spacer {
+  flex: 1;
+}
+
+.link {
+  margin: 0 22px;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0.85;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+}
+
+.circle-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: #1d1f25;
+  margin-right: 12px;
+  cursor: pointer;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  position: relative;
+
+  &:hover {
+    background: #24272e;
+  }
+}
+
+.notif {
+  position: relative;
+
+  .dot {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 7px;
+    height: 7px;
+    background: #ff2e38;
+    border-radius: 50%;
+  }
+}
+
+.profile img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #000000;
+}

@@ -1,0 +1,48 @@
+<div class="panel">
+  <h3>Tracking list</h3>
+
+  <div class="search-wrapper">
+    <input
+      class="search"
+      placeholder="Search by ID, status, origin..."
+      [(ngModel)]="searchTerm"
+      (input)="filterOrders(searchTerm)"
+    />
+
+    <i class="icon-filter"></i>
+  </div>
+
+  @for (order of filteredOrders; track order.id) {
+    <div class="order-card">
+      <div class="header-row">
+        <span class="id">{{ order.id }}</span>
+
+        <span class="status" [class]="order.status.toLowerCase()">
+          {{ order.status }}
+        </span>
+      </div>
+
+      <div class="route-row">
+        <div class="left">
+          <div class="data">{{ order.dataFrom }}</div>
+          <div class="city">{{ order.from }}</div>
+          <div class="date">{{ order.departure }}</div>
+        </div>
+
+        <div class="center">
+          <div class="duration">{{ order.duration }}</div>
+          <div class="arrow">✈</div>
+        </div>
+
+        <div class="right">
+          <div class="data">{{ order.dataTo }}</div>
+          <div class="city">{{ order.to }}</div>
+          <div class="date">{{ order.arrival }}</div>
+        </div>
+      </div>
+    </div>
+  }
+  @empty {
+    <p>No hay órdenes disponibles.</p>
+  }
+</div>
